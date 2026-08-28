@@ -1,0 +1,6 @@
+/target/
+*.jsonl
+/*-analysis.json
+/report*.json
+/construction*.json
+.DS_Store
